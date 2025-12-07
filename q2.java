@@ -14,6 +14,6 @@ public class q2
           System.out.println(num * num);
           num++;
       }
-      System.out.println("The square of 10 natural numbers is: "+ num);
+      System.out.println("These are the squares of the first 10 natural numbers.");
     }  
 }
